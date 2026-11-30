@@ -33,7 +33,7 @@ top_docs:
   - file: Posit Infrastructure/Posit Support.md
     title: Getting support with Posit
   - file: Posit Infrastructure/FAQs.md
-    title: Posit Frequently Asked Questions (FAQs)
+    title: Posit frequently asked questions (FAQs)
 
 # Shown as "Coming Soon", after the ones that exist.
 coming_soon:

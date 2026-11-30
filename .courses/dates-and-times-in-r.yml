@@ -1,5 +1,5 @@
 # yaml-language-server: $schema=https://kb.publichealthscotland.scot/schemas/course.schema.json
-title: Dates & Times in R
+title: Dates & times in R
 description: Learn how to work with dates and times in R.
 type:
   - Online Course

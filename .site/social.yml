@@ -1,12 +1,12 @@
 # The Social page. Text can include Markdown links.
 
 announcements:
-  - title: Data Science Strategy
+  - title: Data science strategy
     text: >-
       Work is currently underway around the organisation's Data Science strategy. This work involves key areas around Training/Development, IT/Infrastructure, Tools/Techniques/Methodologies, and Communications/Engagement. If you have any queries or comments, please contact the [Data Science Team](mailto:phs.datascience@phs.scot?Subject=DSKB%20-%20DSRG).
 
 spotlight:
-  - title: Package Development
+  - title: Package development
     text: >-
       PHS have an internally developed R package for common tasks related to Public Health data. Check out [phsmethods](https://github.com/Public-Health-Scotland/phsmethods) on GitHub or get familiar with the [online course](https://scotland.shinyapps.io/phs-learnr-phsmethods/). Also, feel free to get in touch with the [Transforming Publishing team](mailto:phs.transformingpublishing@phs.scot?Subject=DSKB%20-%20phsmethods) with any questions or suggestions!
 

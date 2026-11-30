@@ -1,5 +1,5 @@
 # yaml-language-server: $schema=https://kb.publichealthscotland.scot/schemas/course.schema.json
-title: Reproducible Environments in R
+title: Reproducible environments in R
 description: Learn about creating and using reproducible environments in R.
 type:
   - Online Course

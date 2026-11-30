@@ -1,5 +1,5 @@
 # yaml-language-server: $schema=https://kb.publichealthscotland.scot/schemas/course.schema.json
-title: Introduction to Linear Modelling in R
+title: Introduction to linear modelling in R
 description: Get started with linear modelling in R, learning how to explain your data and make predictions.
 type:
   - Online Course

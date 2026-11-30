@@ -1,5 +1,5 @@
 # yaml-language-server: $schema=https://kb.publichealthscotland.scot/schemas/course.schema.json
-title: Introduction to Decision Trees in R
+title: Introduction to decision trees in R
 description: Learn the fundamentals of decision trees in R, from data preparation to model evaluation.
 type:
   - Online Course

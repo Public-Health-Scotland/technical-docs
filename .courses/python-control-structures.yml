@@ -1,5 +1,5 @@
 # yaml-language-server: $schema=https://kb.publichealthscotland.scot/schemas/course.schema.json
-title: Python Control Structures
+title: Python control structures
 description: Learn how to control the flow of execution in Python.
 type:
   - Online Course

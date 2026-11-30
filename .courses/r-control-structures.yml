@@ -1,5 +1,5 @@
 # yaml-language-server: $schema=https://kb.publichealthscotland.scot/schemas/course.schema.json
-title: R Control Structures
+title: R control structures
 description: Learn how to control the flow of execution in R.
 type:
   - Online Course

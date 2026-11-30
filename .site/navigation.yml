@@ -1,9 +1,9 @@
 # The documentation menu. Each entry is a folder, or a group of folders
 # ("topics"). A topic's name is its folder's, unless it has a title. Folders
 # that don't exist are left out, and any that aren't listed go under "More".
-- title: Quick Start
-  folder: Quick Start
-- title: Posit Infrastructure
+- title: Quick start
+  folder: Quick start
+- title: Posit infrastructure
   topics:
     - title: General
       folder: Posit Infrastructure
@@ -18,12 +18,13 @@
     - RStudio
     - Positron
     - VS Code
-    - Version Control
+    - title: Version control
+      folder: Version Control
 - title: Languages
   topics:
     - R
     - Python
-- title: Information Sharing
+- title: Information sharing
   folder: Information Sharing
 - title: Glossary
   folder: Glossary

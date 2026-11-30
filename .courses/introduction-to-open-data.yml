@@ -1,5 +1,5 @@
 # yaml-language-server: $schema=https://kb.publichealthscotland.scot/schemas/course.schema.json
-title: Introduction to Open Data
+title: Introduction to open data
 description: Learn about open data, what it is, why we use it, and how to interact with our open data using R.
 type:
   - Online Course
