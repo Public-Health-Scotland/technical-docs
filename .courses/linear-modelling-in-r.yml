@@ -1,0 +1,16 @@
+# yaml-language-server: $schema=https://kb.publichealthscotland.scot/schemas/course.schema.json
+title: Introduction to Linear Modelling in R
+description: Get started with linear modelling in R, learning how to explain your data and make predictions.
+type:
+  - Online Course
+technology: R
+level: 2
+overview: Linear modelling in R is a powerful tool for understanding relationships between variables in your data. This course is an introduction to linear modelling in R, from the foundations. It covers the basics of linear modelling, including fitting models, interpreting results, and making predictions. This course is designed to be a complete introduction to linear modelling in R, so you can use the first few chapters to learn about linear modelling and leave it there. However, the course continues and shows how that linear modelling code can be integrated into R projects. This will be particularly useful for adopting RAP principles, or ensuring the full pipeline is managed within R.
+online: https://scotland.shinyapps.io/phs-learnr-linearmodelling/
+prereqs:
+  - introduction-to-r
+tags:
+  - r
+  - modelling
+order: 11
+added: 2024-12-19

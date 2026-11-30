@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=https://kb.publichealthscotland.scot/schemas/course.schema.json
+title: Python Functions
+description: Learn how to write functions in Python.
+type:
+  - Online Course
+technology: Python
+level: 2
+prereqs:
+  - introduction-to-python
+tags:
+  - python
+order: 17
+added: 2021-02-03

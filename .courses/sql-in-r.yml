@@ -1,0 +1,16 @@
+# yaml-language-server: $schema=https://kb.publichealthscotland.scot/schemas/course.schema.json
+title: SQL in R
+description: Learn about writing and using SQL commands in R.
+type:
+  - Online Course
+technology: R
+level: 2
+overview: Using SQL is is applicable to so many roles, it's almost inevitable that you'll come across it at some stage. However, this could also mean that you inherit pre-written SQL or be dealing with massive quantities of data. Using SQL doesn't need to be intimidating but it's going to make your life a lot easier if you know what you're doing and how to do it efficiently. This course is a complete introduction to SQL from the foundations up, you can use the first few chapters to learn about SQL and leave it there. However, the course continues and shows how that SQL code can be integrated into R, making your coding experience much more seamless. The course concludes with a taster for using an R package, dbplyr. This package allows you to use familiar R syntax (if you're familiar with the Tidyverse) rather than using SQL at all.
+online: https://scotland.shinyapps.io/phs-learnr-sql/
+prereqs:
+  - introduction-to-r
+tags:
+  - r
+  - sql
+order: 5
+added: 2021-02-03

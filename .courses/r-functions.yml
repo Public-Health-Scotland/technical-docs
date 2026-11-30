@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=https://kb.publichealthscotland.scot/schemas/course.schema.json
+title: R Functions
+description: R is a functional programming language. So let's learn how to write some functions.
+type:
+  - Online Course
+technology: R
+level: 2
+prereqs:
+  - introduction-to-r
+tags:
+  - r
+order: 16
+added: 2021-02-03
