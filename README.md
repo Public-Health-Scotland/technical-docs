@@ -10,7 +10,7 @@ Folders are the documentation's topics, and each Markdown file in them is a page
 | --- | --- |
 | `.courses` | The courses on the site's Develop pages, one file each |
 | `.resources` | Textbooks and other guidance, one file each |
-| `.pathways` | Learning pathways |
+| `.pathways` | Introductions to the learning pathways. Their courses are listed from each course's level and tags |
 | `.site` | The documentation menu, and what the home and Social pages show |
 | `.github` | Templates and checks for this repository |
 

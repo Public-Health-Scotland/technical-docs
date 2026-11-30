@@ -3,11 +3,9 @@ title: R control structures
 description: Learn how to control the flow of execution in R.
 type:
   - Online Course
-technology: R
 level: 2
 prereqs:
   - introduction-to-r
 tags:
   - r
 order: 19
-added: 2021-02-03

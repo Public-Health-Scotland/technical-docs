@@ -4,7 +4,6 @@ description: A beginner's course for learning R from the basics.
 type:
   - In-Person Course
   - Online Course
-technology: R
 level: 1
 overview: |-
   In Introduction to R, you're given a brief introduction to programming before building the foundations in R. Throughout the course, you will build from these foundations and master the basics of this widely used open source language, including data structures, flow, exploration, and wrangling. This is all supported with live coding and quizzes so you can be sure you know what you're doing. 
@@ -17,4 +16,3 @@ materials: https://github.com/Public-Health-Scotland/learnr-intro
 tags:
   - r
 order: 1
-added: 2021-02-03

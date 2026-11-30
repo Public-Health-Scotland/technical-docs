@@ -3,7 +3,6 @@ title: Data visualisation in R
 description: Learn about data viz using R. This course has a focus on ggplot2 but includes an introduction to plotly.
 type:
   - Online Course
-technology: R
 level: 2
 overview: |-
   Data visualisation is useful across all roles that interact with data, it's important that these are meaningful and visually appealing too. Building from the Introduction to R course, this course covers the structure on which visualisations are built and then, more practically, how to actually build them. 
@@ -16,4 +15,3 @@ tags:
   - r
   - viz
 order: 3
-added: 2021-07-20

@@ -3,7 +3,6 @@ title: Introduction to R Markdown
 description: Learn about building reports and other functionality of R Markdown.
 type:
   - Online Course
-technology: R
 level: 2
 overview: |-
   R Markdown is used to create outputs such as PDFs, HTML, or even a Shiny app. These are generated from the R Markdown file which simply lays out the document with a minimal and easy to use syntax. You can also include executable code chunks, allowing you to produce visualisations and analytical outputs. R Markdown is already widely used across the organisation, with templates available for publications, presentations, and even training course apps. 
@@ -15,4 +14,3 @@ prereqs:
 tags:
   - r
 order: 4
-added: 2021-05-19

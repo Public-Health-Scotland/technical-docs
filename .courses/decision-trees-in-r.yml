@@ -3,7 +3,6 @@ title: Introduction to decision trees in R
 description: Learn the fundamentals of decision trees in R, from data preparation to model evaluation.
 type:
   - Online Course
-technology: R
 level: 2
 overview: This interactive course introduces decision trees, a powerful machine learning technique for classification and regression tasks, using R. You’ll start by understanding the theory behind decision trees before diving into practical implementation with R and common R packages. Through guided exercises, you’ll learn how to process data, build decision tree models, tune and evaluate performance. By the end of the course, you’ll be able to confidently apply decision trees to real-world datasets and interpret their results effectively.
 online: https://scotland.shinyapps.io/phs-learnr-decisiontrees/
@@ -13,4 +12,3 @@ tags:
   - r
   - modelling
 order: 12
-added: 2025-04-01

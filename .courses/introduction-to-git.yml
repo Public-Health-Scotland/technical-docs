@@ -3,7 +3,6 @@ title: Introduction to Git
 description: A beginner's course for learning git (including GitHub and Gitea) from the basics.
 type:
   - In-Person Course
-technology: Git
 level: 1
 overview: |-
   In Introduction to Git, there is no assumption of any background in Git, or even version control. Instead, this introduces you to version control topics and provides a deeper understanding of how things work, all from the perspective of an R user. The practical elements of the course utilise the user interface on RStudio so, while there's no prerequisite on R, you should be familiar with the RStudio software. 
@@ -13,9 +12,8 @@ booking: https://forms.office.com/Pages/ResponsePage.aspx?id=veDvEDCgykuAnLXmdF5
 timetable: 1 half day (plus both a pre-course check and post-course drop-in)
 materials: https://github.com/Public-Health-Scotland/learn-git
 related:
-  - R
-  - Python
+  - r
+  - python
 tags:
   - git
 order: 2
-added: 2021-07-27

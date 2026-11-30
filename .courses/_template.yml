@@ -12,10 +12,13 @@ description: What someone will learn.
 # How it's delivered: In-Person Course, Online Course, or both.
 type:
   - Online Course
-# R, Python, Git or General.
-technology: R
 # 1 (foundations), 2, 3, or General if it isn't part of a pathway.
 level: 1
+# In lower case: what it teaches, and words people might search for. A course
+# with a level of 1, 2 or 3 needs r, python or git, which puts it on that
+# pathway.
+tags:
+  - r
 
 # --- Optional ---
 
@@ -36,15 +39,9 @@ materials: https://github.com/Public-Health-Scotland/example
 # Courses to do first: their file names, without .yml.
 prereqs:
   - introduction-to-r
-# Other pathways it's useful for: R, Python or Git.
+# Other pathways it's useful for, under "Related technologies": r, python
+# or git.
 related:
-  - Python
-# Words people might search for, in lower case.
-tags:
-  - r
+  - python
 # Position in lists, lowest first. Courses without one come last, by title.
 order: 10
-# Dates are written YYYY-MM-DD. review_interval is in months.
-added: 2026-11-30
-last_reviewed: 2026-11-30
-review_interval: 12

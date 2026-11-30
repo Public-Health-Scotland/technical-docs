@@ -14,13 +14,8 @@ link: https://example.com/textbook
 
 # --- Optional ---
 
-# R, Python, Git or General.
-technology: R
+# Words people might search for, in lower case.
 tags:
   - r
 # Position in lists, lowest first.
 order: 10
-# Dates are written YYYY-MM-DD. review_interval is in months.
-added: 2026-11-30
-last_reviewed: 2026-11-30
-review_interval: 12

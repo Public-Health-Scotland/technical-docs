@@ -3,11 +3,9 @@ title: Dates & times in R
 description: Learn how to work with dates and times in R.
 type:
   - Online Course
-technology: R
 level: 2
 prereqs:
   - introduction-to-r
 tags:
   - r
 order: 18
-added: 2021-02-03

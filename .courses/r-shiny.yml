@@ -3,7 +3,6 @@ title: R Shiny
 description: Learn how to develop web apps and dashboards using R Shiny.
 type:
   - In-Person Course
-technology: R
 level: 3
 overview: R Shiny is an R package that allows you to develop interactive web apps. The use of R Shiny is expansive and flexible, with the ability to integrate with R Markdown and other tools. With an element of web development practices, the course builds the knowledge of Shiny through practical exercises but is thorough enough to cover how each component works. In this course you'll learn how a complete R shiny comes together, from forming your data, developing user interfaces with interactive data visualisations that conform to PHS standards, right through to deploying for others to use on the web.
 booking: https://forms.office.com/Pages/ResponsePage.aspx?id=veDvEDCgykuAnLXmdF5JmibxHi_yzZ9Pvduh8IqoF_5UMk9RVVBZU0ExWlUwUFdMMjI4VFNVRTRTUSQlQCN0PWcu
@@ -15,4 +14,3 @@ prereqs:
 tags:
   - r
 order: 7
-added: 2021-12-07

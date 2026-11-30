@@ -2,9 +2,7 @@
 title: Git guide
 description: Textbook for using git and GitHub within PHS.
 type: Textbook
-technology: Git
 link: https://public-health-scotland.github.io/git-guide/
 tags:
   - git
 order: 1
-added: 2021-08-26
