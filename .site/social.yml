@@ -1,0 +1,47 @@
+# The Social page. Text can include Markdown links.
+
+announcements:
+  - title: Data science strategy
+    text: >-
+      Work is currently underway around the organisation's Data Science strategy. This work involves key areas around Training/Development, IT/Infrastructure, Tools/Techniques/Methodologies, and Communications/Engagement. If you have any queries or comments, please contact the [Data Science Team](mailto:phs.datascience@phs.scot?Subject=DSKB%20-%20DSRG).
+
+spotlight:
+  - title: Package development
+    text: >-
+      PHS have an internally developed R package for common tasks related to Public Health data. Check out [phsmethods](https://github.com/Public-Health-Scotland/phsmethods) on GitHub or get familiar with the [online course](https://scotland.shinyapps.io/phs-learnr-phsmethods/). Also, feel free to get in touch with the [Transforming Publishing team](mailto:phs.transformingpublishing@phs.scot?Subject=DSKB%20-%20phsmethods) with any questions or suggestions!
+
+# icon is teams or slack.
+links:
+  - title: PHS R User Group
+    link: https://teams.microsoft.com/l/team/19%3ae9f55a12b7d94ef49877ff455a07f035%40thread.tacv2/conversations?groupId=ec4250f9-b70a-4f32-9372-a232ccb4f713&tenantId=10efe0bd-a030-4bca-809c-b5e6745e499a
+    icon: teams
+  - title: PHS People Development Hub
+    link: https://teams.microsoft.com/l/team/19%3ade52fa8e8e3847e0bee59ad4322fbb04%40thread.tacv2/conversations?groupId=1d322b44-bb66-4789-bb8e-1c5cffc733b7&tenantId=10efe0bd-a030-4bca-809c-b5e6745e499a
+    icon: teams
+  - title: KIND Learning Network
+    link: https://teams.microsoft.com/l/team/19%3aQZ7-PbFVcziG2piHLt1_ifey3I2cwFL0yBuTSS8vVao1%40thread.tacv2/conversations?groupId=106d08f3-9026-40e2-b3c7-87cd87304d58&tenantId=10efe0bd-a030-4bca-809c-b5e6745e499a
+    icon: teams
+  - title: Data Science Scotland
+    link: https://datasciencescotland.slack.com
+    icon: slack
+
+# type is book or article.
+reading:
+  - title: R for Data Science (R4DS)
+    link: https://r4ds.had.co.nz/index.html
+    by: Hadley Wickham & Garrett Grolemund
+    type: book
+    text: >-
+      "This book will teach you how to do data science with R: You’ll learn how to get your data into R, get it into the most useful structure, transform it, visualise it and model it. In this book, you will find a practicum of skills for data science."
+  - title: Advanced R
+    link: https://adv-r.hadley.nz/
+    by: Hadley Wickham
+    type: book
+    text: >-
+      "This book is designed primarily for R users who want to improve their programming skills and understanding of the language. It should also be useful for programmers coming to R from other languages..."
+  - title: Explain R environments like I’m 5
+    link: https://colinfay.me/explain-environments-eli5/
+    by: All Code No Brain, Collin Fay
+    type: article
+    text: >-
+      "A blog post explaining environments in R that assumes nothing about the readers experience."

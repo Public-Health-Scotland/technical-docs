@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=https://kb.publichealthscotland.scot/schemas/course.schema.json
+title: Introduction to Python
+description: A beginner's course for learning Python from the basics.
+type:
+  - Online Course
+level: 1
+tags:
+  - python
+order: 15

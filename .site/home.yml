@@ -1,0 +1,45 @@
+# What the home page and the Docs page show, apart from quick start guides and
+# learning pathways, which are listed from their own files.
+
+# icon is one of: courses, textbooks, documentation, faqs.
+tiles:
+  - title: Courses
+    text: Internally developed courses from foundations to specific topics relevant to all data-informed roles.
+    action: View courses
+    link: /develop/
+    icon: courses
+  - title: Textbooks
+    text: For learning or reference, see a complete textbook on one of the technologies.
+    action: View textbooks
+    link: /develop/?type=Textbook
+    icon: textbooks
+  - title: Documentation
+    text: Keeping everyone on the same page, sharing common knowledge. This includes style guides, FAQs, etc.
+    action: View documentation
+    link: /docs/
+    icon: documentation
+  - title: FAQs
+    text: Frequently asked questions about the Posit infrastructure.
+    action: View FAQs
+    link: Posit Infrastructure/FAQs.md
+    icon: faqs
+
+# Files in this repository. A title is optional.
+top_docs:
+  - file: Posit Infrastructure/README.md
+    title: What is Posit?
+  - file: Posit Infrastructure/Quick guide to your Posit Workbench session.md
+    title: Quick guide to Posit Workbench sessions
+  - file: Posit Infrastructure/Posit Support.md
+    title: Getting support with Posit
+  - file: Posit Infrastructure/FAQs.md
+    title: Posit frequently asked questions (FAQs)
+
+# Shown as "Coming Soon", after the ones that exist.
+coming_soon:
+  quick_starts:
+    - title: Git
+      text: Quick start guide to using Git, including installation and configuration on desktop and Posit Workbench.
+  pathways:
+    - title: Python
+      text: A structured pathway to learning Python, including topic-led training modules, guidance, and related technologies.

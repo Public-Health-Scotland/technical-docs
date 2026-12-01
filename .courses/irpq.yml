@@ -1,0 +1,9 @@
+# yaml-language-server: $schema=https://kb.publichealthscotland.scot/schemas/course.schema.json
+title: Information Requests and Parliamentary Questions
+description: A course to learn the IR and PQ process within PHS.
+type:
+  - Online Course
+level: General
+overview: "This is the 'Information Requests and Parliamentary Questions' course, which breaks down the overall process of how PHS members should deal with any Information Requests and Parliamentary Questions they may receive as part of their workplace duties. The course is separated into two overarching sections: 'Information Requests' (IRs) and 'Parliamentary Questions (PQs). Within each section, users are shown the overall workflow/process of receiving and responding to IRs and PQs, what considerations users should bear in mind when responding, and what issues they may face. Users are then shown example answers/responses, followed by a 'Knowledge Check' to polish off their learning. The end of the course holds important contacts and information, relevant to IRs and PQs."
+online: https://scotland.shinyapps.io/phs-learn-irpq/
+order: 14

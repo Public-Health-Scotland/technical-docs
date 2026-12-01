@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=https://kb.publichealthscotland.scot/schemas/course.schema.json
+title: Data viz in Python
+description: Learn about data visualisation using Python.
+type:
+  - Online Course
+level: 2
+prereqs:
+  - introduction-to-python
+tags:
+  - python
+  - viz
+order: 23

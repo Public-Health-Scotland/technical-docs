@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=https://kb.publichealthscotland.scot/schemas/resource.schema.json
+title: Git guide
+description: Textbook for using git and GitHub within PHS.
+type: Textbook
+link: https://public-health-scotland.github.io/git-guide/
+tags:
+  - git
+order: 1

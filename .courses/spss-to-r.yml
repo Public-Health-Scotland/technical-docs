@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=https://kb.publichealthscotland.scot/schemas/course.schema.json
+title: SPSS to R
+description: A companion to the Intro to R course for SPSS users, understanding the differences and how to start translating SPSS to R.
+type:
+  - Online Course
+level: 1
+overview: While not repeating the content of the Introduction to R course, this course attempts to support existing SPSS users to transition to R. The course follows the same structure to allow you to compare and see how the code varies between the different technologies.
+online: https://scotland.shinyapps.io/phs-learnr-spsstor/
+prereqs:
+  - introduction-to-r
+tags:
+  - r
+order: 13

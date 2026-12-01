@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=https://kb.publichealthscotland.scot/schemas/course.schema.json
+title: Reproducible environments in R
+description: Learn about creating and using reproducible environments in R.
+type:
+  - Online Course
+level: 2
+overview: This course is a complete introduction to creating and using reproducible environments in R, using the `{renv}` package. It covers reproducibility and the basics of working with environments. The course continues and shows how environments are managed with code, all integrated into R, making your coding experience and collaboration much more seamless. This will be particularly useful for adopting RAP principles, or ensuring the full pipeline is managed within R.
+online: https://scotland.shinyapps.io/phs-learnr-renv
+prereqs:
+  - introduction-to-r
+  - introduction-to-git
+tags:
+  - r
+  - renv
+order: 6

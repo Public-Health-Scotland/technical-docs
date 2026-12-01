@@ -1,0 +1,11 @@
+# yaml-language-server: $schema=https://kb.publichealthscotland.scot/schemas/course.schema.json
+title: R packages
+description: Learn how to build your own R packages and get them ready for CRAN.
+type:
+  - Online Course
+level: 3
+prereqs:
+  - introduction-to-r
+tags:
+  - r
+order: 24

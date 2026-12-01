@@ -1,0 +1,13 @@
+# yaml-language-server: $schema=https://kb.publichealthscotland.scot/schemas/course.schema.json
+title: Introduction to open data
+description: Learn about open data, what it is, why we use it, and how to interact with our open data using R.
+type:
+  - Online Course
+level: 2
+overview: "Open data is the name for publicly released data which is made freely available to everyone to use and reuse in any way they like. With open data, anyone is able to make use of its potential: improving, innovating, and making better decisions. In this course, we provide a theoretical background of open data, building on PHS practices, and then getting practical with some coding examples in R."
+online: https://scotland.shinyapps.io/phs-learnr-opendata
+prereqs:
+  - introduction-to-r
+tags:
+  - r
+order: 9

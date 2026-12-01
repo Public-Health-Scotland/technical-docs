@@ -1,0 +1,12 @@
+# yaml-language-server: $schema=https://kb.publichealthscotland.scot/schemas/course.schema.json
+title: PHS methods
+description: The first step in taking R further. Learn about the `phsmethods` package created by and for staff in PHS.
+type:
+  - Online Course
+level: 2
+online: https://scotland.shinyapps.io/phs-learnr-phsmethods/
+prereqs:
+  - introduction-to-r
+tags:
+  - r
+order: 8

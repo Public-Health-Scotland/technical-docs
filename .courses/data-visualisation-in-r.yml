@@ -1,0 +1,17 @@
+# yaml-language-server: $schema=https://kb.publichealthscotland.scot/schemas/course.schema.json
+title: Data visualisation in R
+description: Learn about data viz using R. This course has a focus on ggplot2 but includes an introduction to plotly.
+type:
+  - Online Course
+level: 2
+overview: |-
+  Data visualisation is useful across all roles that interact with data, it's important that these are meaningful and visually appealing too. Building from the Introduction to R course, this course covers the structure on which visualisations are built and then, more practically, how to actually build them. 
+
+  The ggplot2 package is the primary R package that is used across the organisation and in this course. However, this package is built on the same underlying structure as the plotly package. When things need to get interactive on your visualisations, you'll need to use plotly.
+online: https://scotland.shinyapps.io/phs-learnr-dataviz/
+prereqs:
+  - introduction-to-r
+tags:
+  - r
+  - viz
+order: 3

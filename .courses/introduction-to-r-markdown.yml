@@ -1,0 +1,16 @@
+# yaml-language-server: $schema=https://kb.publichealthscotland.scot/schemas/course.schema.json
+title: Introduction to R Markdown
+description: Learn about building reports and other functionality of R Markdown.
+type:
+  - Online Course
+level: 2
+overview: |-
+  R Markdown is used to create outputs such as PDFs, HTML, or even a Shiny app. These are generated from the R Markdown file which simply lays out the document with a minimal and easy to use syntax. You can also include executable code chunks, allowing you to produce visualisations and analytical outputs. R Markdown is already widely used across the organisation, with templates available for publications, presentations, and even training course apps. 
+
+  In this course you'll learn the foundations and practicalities of using R Markdown. While there's enough theory to understand how things work, there's practical exercises to get familiar and embed your learning. You'll need to do most of the practical exercises on RStudio (desktop or server) as the training app can't show the outputs.
+online: https://scotland.shinyapps.io/phs-learnr-rmarkdown/
+prereqs:
+  - introduction-to-r
+tags:
+  - r
+order: 4

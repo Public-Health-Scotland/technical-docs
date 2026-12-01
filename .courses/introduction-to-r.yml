@@ -1,0 +1,18 @@
+# yaml-language-server: $schema=https://kb.publichealthscotland.scot/schemas/course.schema.json
+title: Introduction to R
+description: A beginner's course for learning R from the basics.
+type:
+  - In-Person Course
+  - Online Course
+level: 1
+overview: |-
+  In Introduction to R, you're given a brief introduction to programming before building the foundations in R. Throughout the course, you will build from these foundations and master the basics of this widely used open source language, including data structures, flow, exploration, and wrangling. This is all supported with live coding and quizzes so you can be sure you know what you're doing. 
+
+  While the use of R continues to grow globally, PHS continues to secure the infrastructure and tools for everyone to make the best use of this technology. This course is suitable for everyone new to R and provides the knowledge to build topic specific skills.
+online: https://scotland.shinyapps.io/phs-learnr-intro/
+booking: https://forms.office.com/Pages/ResponsePage.aspx?id=veDvEDCgykuAnLXmdF5JmmiLaHlezqJOh-fBWH8cGyhUQUlQMVNZMk1aTjdCMllRTFJNWkZKTFNSMy4u
+timetable: 3 half days (plus a pre-course check)
+materials: https://github.com/Public-Health-Scotland/learnr-intro
+tags:
+  - r
+order: 1

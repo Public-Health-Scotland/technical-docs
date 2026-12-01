@@ -1,0 +1,21 @@
+# yaml-language-server: $schema=https://kb.publichealthscotland.scot/schemas/resource.schema.json
+#
+# To add a textbook or guidance, copy this file, name it after the resource
+# (for example git-guide.yml) and fill it in. Delete any optional lines you
+# don't need.
+
+# --- Required ---
+
+title: Name of the resource
+description: One sentence, shown on its card.
+# Textbook or Guidance.
+type: Textbook
+link: https://example.com/textbook
+
+# --- Optional ---
+
+# Words people might search for, in lower case.
+tags:
+  - r
+# Position in lists, lowest first.
+order: 10

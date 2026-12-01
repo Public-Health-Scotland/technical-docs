@@ -1,0 +1,47 @@
+# yaml-language-server: $schema=https://kb.publichealthscotland.scot/schemas/course.schema.json
+#
+# To add a course, copy this file, name it after the course (for example
+# data-cleaning-in-r.yml) and fill it in. The file name becomes the course's
+# web address. Delete any optional lines you don't need.
+
+# --- Required ---
+
+title: Name of the course
+# One sentence, shown on the course's card.
+description: What someone will learn.
+# How it's delivered: In-Person Course, Online Course, or both.
+type:
+  - Online Course
+# 1 (foundations), 2, 3, or General if it isn't part of a pathway.
+level: 1
+# In lower case: what it teaches, and words people might search for. A course
+# with a level of 1, 2 or 3 needs r, python or git, which puts it on that
+# pathway.
+tags:
+  - r
+
+# --- Optional ---
+
+# A few paragraphs for the course's page. Leave a blank line between them.
+overview: |-
+  The first paragraph.
+
+  The second paragraph.
+# Where to take the online course. Without it, the course is "Coming soon".
+online: https://example.com/course
+# The booking form for an in-person course. The Book button only shows when
+# bookings is open.
+booking: https://example.com/form
+bookings: closed
+timetable: 2 half days
+# In-person course materials, which people can use to run it themselves.
+materials: https://github.com/Public-Health-Scotland/example
+# Courses to do first: their file names, without .yml.
+prereqs:
+  - introduction-to-r
+# Other pathways it's useful for, under "Related technologies": r, python
+# or git.
+related:
+  - python
+# Position in lists, lowest first. Courses without one come last, by title.
+order: 10
