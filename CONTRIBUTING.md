@@ -13,6 +13,7 @@ The following is a set of guidelines for contributing to PHS technical documenta
 [Documentation Structure](#documentation-structure)
 
 * [Document details](#document-details)
+* [Courses and resources](#courses-and-resources)
 
 [How Can I Contribute?](#how-can-i-contribute)
 
@@ -45,13 +46,15 @@ All directories need to be on a single level, with no sub-directories. Currently
 * *Python* - content for Python within PHS.
 * *R* - content for R within PHS.
 * *Version Control* - content for version control within PHS.
+* *Positron* - content for Positron within PHS.
+* *Information Sharing* - content for information requests and sharing information.
 * *Glossary* - used to host the Data Science glossary, should not be added to.
 
 ### Files
 
 Files created should be a `.md` file within a directory, with the following considerations:
 
-* *File name* should be human readable, in title case, with spaces. The name is directly used in the navigation bar, so should be as descriptive as possible.
+* *File name* should be human readable, in sentence case, with spaces. The page's web address comes from the name, so renaming a file breaks links to it. The title shown on the site is the document's first heading.
   * Where the document is a step-by-step set of instructions that are universal, the file name should start with "How to ".
   * Where the document is a recommended practice, the file name should start with "Recommended ".
 * *File structure* should follow standard markdown linting rules.
@@ -81,6 +84,26 @@ review_interval: 12
 * *author* is the GitHub username of the person who wrote the doc.
 * *last_reviewed* is the date someone last checked the whole doc was still accurate, written as `YYYY-MM-DD`.
 * *review_interval* is how many months the doc stays current after a review, from 1 to 36. Docs are due for review after 12 months if this isn't set.
+
+### Courses and resources
+
+Each course on the site's Develop pages is a YAML file in `.courses`, and each textbook or guide is one in `.resources`. Some file browsers hide folders that start with a dot, but GitHub always shows them.
+
+* *To add one*, copy `_template.yml` in the same folder and fill it in. The template explains every field. Name the file in lower case with hyphens, for example `data-cleaning-in-r.yml`.
+* *The file name is the web address*, such as `/develop/data-cleaning-in-r/`. Renaming a course's file breaks links to it, and courses that list it in `prereqs` need the new name.
+* *To put a course on a pathway*, set its `level` to 1, 2 or 3 and include an `r`, `python` or `git` tag.
+* *To open or close bookings* for an in-person course, set `bookings` to `open` or `closed`. An open course needs a `booking` link.
+* *An online course with no `online` link* is shown as "Coming soon".
+* *To remove one*, delete its file, and remove its name from other courses' `prereqs`.
+
+Put text that contains a colon followed by a space in quotes, and indent with spaces rather than tabs.
+
+The check on pull requests doesn't read these files yet. A file with a mistake is left off the site, so after merging, look for your change on the [Develop pages](https://kb.publichealthscotland.scot/develop/). To check it first, in a checkout of [knowledge-base](https://github.com/Public-Health-Scotland/knowledge-base) next to this one, run:
+
+```bash
+npm install
+npm run catalogue:check -- --dir ../technical-docs
+```
 
 ## How Can I Contribute?
 
