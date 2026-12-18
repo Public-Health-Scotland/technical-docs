@@ -61,7 +61,9 @@ Such commands can be replaced with:
 
 `rstudioapi::askForPassword("Enter your LDAP password")`
 
-This allows users to enter sensitive information, such as usernames, passwords, and API keys, through a user interface instead of storing it directly in their code.
+This allows users to enter sensitive information, such as usernames, passwords, and API keys through a user interface instead of storing it directly in their code.
+
+Note that the rstudioapi package will need to be installed before use.
 
 ## Viewing database connections in Positron
 
