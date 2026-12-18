@@ -50,3 +50,23 @@ Please note: your home environment, including packages, may be cleared during up
 Alternatively, open the Command Palette and select Interpreter: Restart Active Interpreter Session. This restarts the active interpreter without restarting Positron or closing your Workbench session.
 
 Restarting the active R interpreter removes all objects from the session and provides a clean environment.
+
+## Connecting to databases in Positron
+
+**Some commands and packages for connecting to databases in RStudio no longer work in Positron**
+
+RStudio-specific commands, such as `.rs.askForPassword()`, to prompt users to enter their database password, are not supported in Positron.
+
+Such commands can be replaced with:
+
+`rstudioapi::askForPassword("Enter your LDAP password")`
+
+This allows users to enter sensitive information, such as usernames, passwords, and API keys through a user interface instead of storing it directly in their code.
+
+Note that the rstudioapi package will need to be installed before use.
+
+## Viewing database connections in Positron
+
+**The database pane that was available in RStudio is not available in the current version of Positron.**
+
+It is very likely that such features will be available in future upgrades of the Posit Workbench platform.
